@@ -18,4 +18,4 @@ Create a bot in Grok Bot and add:
 - **Knowledge:** the three skills in `skills/`. Choose Getting started for the first chat.
 - **Integration:** Sentry.
 
-The skills tell Judd to read and recommend, never to change settings or spend money. The Sentry connection itself may allow changes, so check its permissions when you sign in.
+The skills tell Judd to read and recommend, never to change settings or spend money. The Sentry connection itself may allow changes, so if Sentry asks what to allow when you sign in, keep only **Inspect Issues & Events**.
