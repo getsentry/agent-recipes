@@ -1,0 +1,5 @@
+# Holds the Sentry and Slack logins. ant apply creates the container only;
+# connect both accounts in the Console (see README step 2).
+type: vault
+display_name: agent-observer
+

@@ -1,0 +1,13 @@
+name: agent-observer-weekly
+agent: ./agent.md
+environment_id: ./environment.yaml
+vault_ids: [YOUR_VAULT_ID]       # vlt_... from claude-lock.json, after the first apply
+budget: {type: limit, max_list_cost: {amount: "500", currency: USD}}   # stops a run at $5
+schedule: {type: cron, expression: "0 9 * * 1", timezone: America/New_York}   # example: Mondays at 9 a.m.
+initial_events:
+  - type: user.message
+    content:
+      - type: text
+        text: |
+          Run the report for the Sentry organization YOUR_ORG, comparing the last 7 days with the 7 days before. Post it in the Slack channel #YOUR_CHANNEL.
+
